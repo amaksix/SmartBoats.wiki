@@ -1,4 +1,4 @@
-# Comparing two types of a pirate agents.
+# Comparing two types of pirate agents.
 
 ## Introduction
 In this project are compared two AI, where one has more possibilities to mutate and earn point than another one. This prototype is based on the simple game called SmartBoats made in Unity by Yves Rebouças Serpa. There are two agents, Boat and Pirate. They are competing against each other in order to get more scores. Boats are getting scores by collecting Boxes which are locates all over the map. Pirates can get points by also collecting Boxes but also they can get point by destroying boats. There are short runs played after which the winner for each Agent type is chosen and is used for the next round generations. The goal of this project was to add new functionality to the Pirate Agent and compare it to the Base Pirate to see, how new Upgraded Pirates will perform.
@@ -15,3 +15,39 @@ pirate ships cannibalisation, to make sure only the best of them stays, to measu
 ## Implementation
 So as new functionality to the Updated pirates was chosen a possibility to destroy other pirates ships. But in order to decide which pirate can destroy and which will be destroyed, it was needed to base this on some value. That's why all pirate ships got assigned size value, which they could inherit from their parent with slight mutation. This value was assigned at the beginning of the simulation to each pirate ship with a random value between 50 and 150. In order to visualize that every time size got assigned or changed actual scaling of the Pirate ships got adjusted according to size value, but the formula scale * size/100. Rules were very simple, the bigger pirate ship can destroy the smaller pirate ship. There was also a little reality touch added since all ships have speed value and sight value, they were also made dependent on size, however, this was not a straight dependency they had an influencing factor for that. 
 ![](https://github.com/amaksix/SmartBoats/blob/61871fd97bb31d9afa73a3f15e1fe4b31a1d5141/DifferentshipSize.PNG)
+
+## Results
+A different version of pirates was run separately from each other, and in order to make sure that they got tested in the same environment and cases, seeds for randomness were used. This will also allow us to see how changes in the pirates have affected boats. In order two see how pirates perform in a different situation there would be two different simulations runed, one with a low amount of boats and another one with big amount. 
+For the first run, these parameters were used:
+* Round Time: 25s
+* Boxes in the area: 150
+* Boats in the area: 10
+* Pirates in the area: 5
+* Mutation chance: 35
+* Mutation factor: 2
+This how it looked like in the simulation. 
+![](https://github.com/amaksix/SmartBoats/blob/a783cf04944f636d992d66c1cc51fd2de3857bf5/LowLoad.PNG)
+
+This made it almost impossible for the pirates to contact each other so let's see what were the results of the simulation.
+![](https://github.com/amaksix/SmartBoats/blob/a783cf04944f636d992d66c1cc51fd2de3857bf5/Low%20load%20run.PNG)
+
+It's barely visible the difference between the pirate ships, however, it seems like boats had a bit more space against the updated pirate agent, that's probably because updated pirate agents were doing worse in that scenario than default once. 
+
+![](https://github.com/amaksix/SmartBoats/blob/a783cf04944f636d992d66c1cc51fd2de3857bf5/Low%20load%20Only%20Pirates.PNG)
+
+This chart is the same as on above but only boats are removed so we can have a better look at what is happening here. It seems like default pirates are doing better than updated in the total amount of points per round. Seems like updated pirates are progressing slower in free space than the default pirates do. But since there is still a chance that updated pirates are reducing their amount and total scores per round because of that it's needed to check another chart which will show how pirate ship are doing individually on average per round.
+ 
+![](https://github.com/amaksix/SmartBoats/blob/a783cf04944f636d992d66c1cc51fd2de3857bf5/LowLoadAveragePerPirate.PNG)
+
+Well, even here it seems like updated pirates are worse than default pirates in free space where there is almost no collision happening between pirate ships.
+
+For the second test, there will be a run simulation with a big amount of agents. These parameters were used for this simulation:
+* Round Time: 25s
+* Boxes in the area: 150
+* Boats in the area: 120
+* Pirates in the area: 120
+* Mutation chance: 35
+* Mutation factor: 2
+
+This how it looked like in the simulation.
+![](https://github.com/amaksix/SmartBoats/blob/a783cf04944f636d992d66c1cc51fd2de3857bf5/BigLoad.PNG)
