@@ -51,3 +51,11 @@ For the second test, there will be a run simulation with a big amount of agents.
 
 This how it looked like in the simulation.
 ![](https://github.com/amaksix/SmartBoats/blob/a783cf04944f636d992d66c1cc51fd2de3857bf5/BigLoad.PNG)
+
+![](https://github.com/amaksix/SmartBoats/blob/a783cf04944f636d992d66c1cc51fd2de3857bf5/BigLoadRun.PNG)
+
+In this second test run chart, we can see that in total per round default pirates are doing better and also completely destroying all the boats because for almost more than half of the generations boats against default pirates haven't scored a single score. Boats against updated pirate were doing a bit better probably because there was more room for movement since pirates would destroy each other. Updated pirates are scoring less in total per round because probably at least half of them is destroyed and their score was not counted. Also, we can see that after a certain point default pirates are stable in the number of points they are making per round. This is happening because there is simply nowhere to get point from since boxes and boat are limited and they can't destroy each other, so basically they have reached the top number and stayed at this level. 
+
+![](https://github.com/amaksix/SmartBoats/blob/a783cf04944f636d992d66c1cc51fd2de3857bf5/BigLoadAveragePerPirate.PNG)  
+
+In this chart, we can see that default pirate stays at the same level all the time, which was obvious from the previous chart. However, we can see that as the individual updated pirated becomes better and better.   
