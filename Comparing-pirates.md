@@ -59,3 +59,6 @@ In this second test run chart, we can see that in total per round default pirate
 ![](https://github.com/amaksix/SmartBoats/blob/a783cf04944f636d992d66c1cc51fd2de3857bf5/BigLoadAveragePerPirate.PNG)  
 
 In this chart, we can see that default pirate stays at the same level all the time, which was obvious from the previous chart. However, we can see that as the individual updated pirated becomes better and better.   
+
+## Conclusion
+ Update changed the behaviour of the pirate ship. On the small load, updated pirates are doing the same or slightly worse than default pirates because the new mechanic of destroying other ships isn't really getting involved, since they can barely see and contact each other. When there was a big load, updated pirates, started to score way less as the team, but the ones which survived that, are showing a stronger pace than Default ships. Actually a big load after approximately 20 generations for default ship there was no room left for improving the performance when updated ships could improve if there probably would be 100 generations more.
